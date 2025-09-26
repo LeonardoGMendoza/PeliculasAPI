@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\PeliculasAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{680A41FE-A634-4740-9AEC-1A16DCD410E8}|PeliculasAPI.csproj|c:\\users\\leonardo\\documents\\atividadespoo\\01_fundamentais\\peliculasapi\\controllers\\peliculacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{680A41FE-A634-4740-9AEC-1A16DCD410E8}|PeliculasAPI.csproj|solutionrelative:controllers\\peliculacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{680A41FE-A634-4740-9AEC-1A16DCD410E8}|PeliculasAPI.csproj|c:\\users\\leonardo\\documents\\atividadespoo\\01_fundamentais\\peliculasapi\\models\\pelicula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{680A41FE-A634-4740-9AEC-1A16DCD410E8}|PeliculasAPI.csproj|solutionrelative:models\\pelicula.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 448,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Pelicula.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\PeliculasAPI\\Models\\Pelicula.cs",
+              "RelativeDocumentMoniker": "Models\\Pelicula.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\PeliculasAPI\\Models\\Pelicula.cs",
+              "RelativeToolTip": "Models\\Pelicula.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T22:44:12.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PeliculaController.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\PeliculasAPI\\Controllers\\PeliculaController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PeliculaController.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Documents\\AtividadesPOO\\01_Fundamentais\\PeliculasAPI\\Controllers\\PeliculaController.cs",
+              "RelativeToolTip": "Controllers\\PeliculaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T22:36:47.147Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

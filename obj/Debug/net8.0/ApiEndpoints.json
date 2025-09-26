@@ -1,0 +1,24 @@
+[
+  {
+    "ContainingType": "PeliculasAPI.Controllers.PeliculaController",
+    "Method": "AdicionarPelicula",
+    "RelativePath": "Pelicula",
+    "HttpMethod": "",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pelicula",
+        "Type": "PeliculasAPI.Models.Pelicula",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Void",
+        "MediaTypes": [],
+        "StatusCode": 200
+      }
+    ]
+  }
+]
